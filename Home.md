@@ -6,10 +6,11 @@ Welcome to the Hello-World wiki!
 
 >여기는 인용문.
 
+```
 public class HelloWorld {
 	public static void main(String[] args) {
 		System.out.println("Hello World");
 		System.out.print("hahaha");
 	}
-}
+```
  
